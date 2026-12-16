@@ -1,5 +1,8 @@
 ## 4.1.0-SNAPSHOT 2026-XX-XX
 
+### Features
+* Add DeployConfig.json (ADR-0013 Configuration Management) ([MODRS-260](https://folio-org.atlassian.net/browse/MODRS-260))
+
 ### Breaking changes
 * PubSub deprecation: Implement Kafka LOG_RECORD Event Processing, remove PubSub infrastructure ([MODRS-170](https://folio-org.atlassian.net/browse/MODRS-170))
 
